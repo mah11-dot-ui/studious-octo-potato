@@ -1,0 +1,72 @@
+/* font class */
+
+.roboto-normal {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+nav ul li {
+    list-style: none;
+    cursor: cell;
+}
+
+nav li a {
+    text-decoration: none;
+    color: black;
+}
+.nav-bg {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link{
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.btn-primary{
+    background-color: chocolate;
+    padding: 20px 30px;
+    border-radius: 5px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+}
+
+.header-title{
+    font-size: 50px;
+    color: darkgray;
+}
+
+.header-Hading{
+    font-size: 100px;
+}
+
+.heading-p{
+    color: darkgrey;
+}
+
+.header{
+    display: flex;
+}
+
+.cards{
+    display: flex;
+    gap: 14px;
+}
+
+.card{
+    box-shadow: 0 6px 100px 2px rgba(0, 0, 0, 0.06);
+    
+}
+
+.card-title{
+    text-align: center;
+}
